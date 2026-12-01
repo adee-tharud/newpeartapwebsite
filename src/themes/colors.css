@@ -1,0 +1,29 @@
+/* PearTap color palette from the Figma promo design and its live prototype. */
+@theme {
+  /* Brand actions and display headings. */
+  --color-primary: #1b5fe3;
+  --color-secondary: #0c3577;
+
+  /* Default, supporting, and inverse text. */
+  --color-ink: #0f1b33;
+  --color-muted: #55657f;
+  --color-inverse: #ffffff;
+
+  /* Page backgrounds, device preview, highlights, and dividers. */
+  --color-canvas: #f7fafe;
+  --color-surface-blue: #e4f2fc;
+  --color-device-screen: #e1f0fb;
+  --color-highlight: #c9e4f8;
+  --color-border: #dde6f2;
+
+  /* Secure Vault backgrounds and light accents. */
+  --color-vault: #0a1f47;
+  --color-vault-panel: #14306a;
+  --color-vault-accent: #b9d3f7;
+
+  /* Escalation alert and its background. */
+  --color-alert: #e25c4b;
+  --color-alert-soft: #fdf3f1;
+}
+
+/* Tailwind's built-in black (#000000) covers the black shadow in Figma. */
