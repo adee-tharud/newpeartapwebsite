@@ -17,8 +17,8 @@ export default function SiteHeader() {
         }
       }}
     >
-      <PageContainer className="flex h-16 items-center justify-between gap-3 md:gap-6">
-        <a href="#top" aria-label="PearTap home" className="flex shrink-0 items-center gap-2.5 text-[1.375rem] font-extrabold tracking-[-0.02em] text-primary" onClick={() => setMenuOpen(false)}>
+      <PageContainer className="flex h-16 items-center justify-between gap-3 max-[360px]:gap-2 md:gap-6">
+        <a href="#top" aria-label="PearTap home" className="flex shrink-0 items-center gap-2.5 text-[1.375rem] font-extrabold tracking-[-0.02em] text-primary max-[360px]:text-lg" onClick={() => setMenuOpen(false)}>
           <BrandMark />
           PearTap
         </a>
@@ -28,7 +28,7 @@ export default function SiteHeader() {
           ))}
         </nav>
         <div className="flex shrink-0 items-center gap-1 sm:gap-3">
-          <a href="#download" onClick={() => setMenuOpen(false)} className="rounded-full bg-primary px-3.5 py-2.5 text-sm font-semibold text-inverse transition-colors hover:bg-secondary sm:px-5">
+          <a href="#download" onClick={() => setMenuOpen(false)} className="rounded-full bg-primary px-3.5 py-2.5 text-sm font-semibold text-inverse transition-colors hover:bg-secondary max-[360px]:px-2.5 sm:px-5">
             Get the app
           </a>
           <button

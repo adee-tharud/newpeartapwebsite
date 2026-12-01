@@ -3,7 +3,7 @@ export const supportEmail = 'hello@peartap.app'
 export const navigation = [
   { label: 'How it works', href: '#how' },
   { label: 'Secure Vault', href: '#vault' },
-  { label: 'Stories', href: '#stories' },
+  { label: 'Caregivers', href: '#caregivers' },
   { label: 'FAQ', href: '#faq' },
 ]
 
@@ -50,51 +50,56 @@ export const reminders = [
   { time: '9:15 PM', message: 'Still there? One tap and we’re all good.' },
 ]
 
-export const stories = [
-  {
-    quote: 'I used to text Mum every night and she hated it. Now she taps once, I hear nothing, and we actually talk about real things when we call.',
-    initials: 'NP',
-    name: 'Nimali P.',
-    description: 'In her mum’s trusted circle',
-  },
-  {
-    quote: 'I moved to a new city for work and know nobody here yet. Two seconds a day and my sister stops worrying.',
-    initials: 'KS',
-    name: 'Kavindu S.',
-    description: 'Lives alone, 29',
-  },
-  {
-    quote: 'It never feels like being watched. It feels like someone has my back if I take a fall.',
-    initials: 'ML',
-    name: 'Margaret L.',
-    description: 'Retired teacher, 74',
-  },
+export const caregiverSteps = [
+  'Install PearTap on your phone.',
+  'Create an account and choose the caregiver role.',
+  'Paste the invite link you received into PearTap to connect.',
 ]
 
 export const faqs = [
   {
     id: 'forgot-check-in',
-    question: 'What happens if I just forget to check in?',
-    answer: 'Nothing alarming. A grace period starts and PearTap sends you a few friendly reminders first. Your circle only hears from us if that grace period runs out with no reply.',
+    question: 'What happens if I miss a check-in?',
+    answer: 'PearTap gives you a grace period and sends friendly reminders. If the grace period ends without a check-in, PearTap alerts the people you’ve chosen.',
+  },
+  {
+    id: 'offline',
+    question: 'What if my phone dies or I lose internet access?',
+    answer: 'If your phone is off or offline, PearTap may not receive your check-in. If the grace period ends before PearTap receives it, your trusted circle gets an alert.',
+  },
+  {
+    id: 'alerts',
+    question: 'Who gets alerted, how are they contacted, and what do they see?',
+    answer: 'PearTap sends an alert to the people you’ve connected with in your trusted circle. It tells them you missed a check-in and shows when you last checked in, so they can call or stop by.',
+  },
+  {
+    id: 'caregiver-account',
+    question: 'Do the people in my trusted circle need to install PearTap?',
+    answer: 'Yes. To join your trusted circle, your caregiver needs to install PearTap and create a caregiver account. Then they paste the invite link you send them into the app to connect with you.',
   },
   {
     id: 'tracking',
     question: 'Does PearTap track my location or activity?',
-    answer: 'No. PearTap only knows whether you tapped “I’m okay.” When you check in, nothing is sent to anyone and your day stays private.',
-  },
-  {
-    id: 'alerts',
-    question: 'Who gets alerted, and what do they see?',
-    answer: 'Only the caregivers and loved ones you add to your trusted circle. They’re told you haven’t checked in and when your last check-in was, so they can call or stop by.',
+    answer: 'No. Your check-in tells PearTap you’re okay. When you check in, your trusted circle gets no notification.',
   },
   {
     id: 'schedule',
-    question: 'Can I change when and how often I check in?',
-    answer: 'Yes. Set your own rhythm and reminder time in the app, and check in early whenever it suits you.',
+    question: 'Can I change my check-in time or frequency?',
+    answer: 'Yes. You can choose your check-in schedule and reminder time in the app. You can also check in early whenever it suits you.',
   },
   {
     id: 'vault-privacy',
-    question: 'How private is the Secure Vault?',
-    answer: 'Vault notes are encrypted on your device with end-to-end, client-side encryption before they leave it. They’re delivered to the recipients you chose only if your full escalation plan triggers.',
+    question: 'Who can read my Secure Vault notes, and when?',
+    answer: 'Your notes are encrypted on your device before they leave it. PearTap can’t read them. Only your chosen recipients receive the notes you’ve shared with them, and only after every step of your missed check-in plan has run without a check-in.',
+  },
+  {
+    id: 'emergency-response',
+    question: 'Is PearTap an emergency response service?',
+    answer: 'PearTap is a daily check-in app that alerts the people you trust so they can check on you. If you need urgent help, contact your local emergency services directly.',
+  },
+  {
+    id: 'pricing',
+    question: 'Is PearTap free?',
+    answer: 'Yes. PearTap is free to download and use.',
   },
 ]
