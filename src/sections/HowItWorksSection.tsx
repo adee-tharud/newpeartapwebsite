@@ -24,7 +24,7 @@ function ReminderPreview() {
 function AlertPreview() {
   return (
     <div className="mt-5 max-w-md space-y-1.5 rounded-2xl border border-alert/25 bg-alert-soft px-4 py-4 text-sm">
-      <p className="font-semibold text-alert">PearTap alert · to Nimali</p>
+      <p className="font-semibold text-alert-text">PearTap alert · to Nimali</p>
       <p className="font-medium">Adeesha hasn’t checked in today. Last check-in was yesterday at 7:42 PM.</p>
       <p className="text-muted">Could you give them a call or stop by?</p>
     </div>
@@ -46,7 +46,7 @@ export default function HowItWorksSection() {
                 <img src={icons[id]} width="18" height="18" alt="" />
               </div>
               <div className="max-w-lg pt-1.5">
-                <p className={`text-sm font-semibold ${id === 'alert' ? 'text-alert' : 'text-primary'}`}>{label}</p>
+                <p className={`text-sm font-semibold ${id === 'alert' ? 'text-alert-text' : 'text-primary'}`}>{label}</p>
                 <h3 className="mt-1 text-2xl font-bold tracking-[-0.02em]">{title}</h3>
                 <p className="mt-2 text-[1.0625rem] leading-relaxed text-muted">{body}</p>
                 {id === 'reminders' && <ReminderPreview />}

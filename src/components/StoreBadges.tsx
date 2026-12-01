@@ -19,7 +19,6 @@ export default function StoreBadges({ download = false }: { download?: boolean }
       <div className="flex flex-wrap gap-3">
         {stores.map((store) => {
           const badgeClass = `inline-flex min-h-14 items-center gap-3 rounded-2xl px-4 py-2 text-left transition-colors sm:px-5 ${badgeStyle}`
-          const label = `${store.label} ${store.name}`
           const content = (
             <>
               <img src={download ? store.darkIcon : store.lightIcon} width="24" height="24" alt="" className="shrink-0" />
@@ -32,9 +31,9 @@ export default function StoreBadges({ download = false }: { download?: boolean }
           const href = download ? store.downloadUrl : '#download'
 
           return href ? (
-            <a key={store.name} href={href} className={badgeClass} aria-label={label}>{content}</a>
+            <a key={store.name} href={href} className={badgeClass}>{content}</a>
           ) : (
-            <button key={store.name} type="button" className={`cursor-pointer ${badgeClass}`} aria-label={label} onClick={() => setUnavailableStore(store.name)}>
+            <button key={store.name} type="button" className={`cursor-pointer ${badgeClass}`} onClick={() => setUnavailableStore(store.name)}>
               {content}
             </button>
           )

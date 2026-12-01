@@ -12,7 +12,7 @@ export default function HeroSection() {
             Live alone, never unnoticed.
           </h1>
           <p className="mt-6 max-w-[33rem] text-lg leading-relaxed text-muted sm:text-xl">
-            One tap a day tells PearTap you’re okay. If you ever miss it, the people you trust find out — gently, and only when it matters.
+            PearTap is a free daily check-in app for people who live alone. Tap once to say you’re okay. If you miss a check-in, PearTap sends reminders before alerting your trusted circle.
           </p>
           <div className="mt-9"><StoreBadges /></div>
           <p className="mt-6 flex items-center gap-2 text-sm text-muted">

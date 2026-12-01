@@ -66,7 +66,7 @@ export default function CheckInDemo() {
           </div>
           <div aria-hidden="true" className="mt-auto grid h-[3.8125rem] shrink-0 grid-cols-4 border-t border-border bg-inverse px-1 pt-2">
             {tabs.map(({ name, icon }) => (
-              <span key={name} className={`flex flex-col items-center gap-0.5 text-[0.53125rem] ${name === 'Home' ? 'font-bold text-primary' : 'font-medium text-muted/80'}`}>
+              <span key={name} className={`flex flex-col items-center gap-0.5 text-[0.53125rem] ${name === 'Home' ? 'font-bold text-primary' : 'font-medium text-muted'}`}>
                 <MaskIcon className={`size-[1.0625rem] ${icon}`} />
                 {name}
               </span>

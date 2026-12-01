@@ -21,8 +21,9 @@
   --color-vault-panel: #14306a;
   --color-vault-accent: #b9d3f7;
 
-  /* Escalation alert and its background. */
+  /* Escalation alert, accessible text, and its background. */
   --color-alert: #e25c4b;
+  --color-alert-text: #b33c2e;
   --color-alert-soft: #fdf3f1;
 }
 

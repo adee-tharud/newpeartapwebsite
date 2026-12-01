@@ -2,13 +2,62 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/peartap-icon.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/peartap-favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="PearTap is a simple daily check-in app. One tap tells PearTap you’re okay, and your trusted circle is alerted only if you miss your check-in." />
-    <title>PearTap — Live alone, never unnoticed.</title>
+    <title>PearTap | Free Daily Check-In App for People Who Live Alone</title>
+    <meta name="description" content="PearTap is a free daily check-in app for people who live alone. Check in with one tap. If you miss it, get reminders before your trusted circle is alerted." />
+    <link rel="canonical" href="https://www.peartap.com/" />
+    <meta name="robots" content="max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PearTap" />
+    <meta property="og:url" content="https://www.peartap.com/" />
+    <meta property="og:title" content="PearTap | Free Daily Check-In App for People Who Live Alone" />
+    <meta property="og:description" content="Check in with one tap. PearTap sends friendly reminders if you miss it and alerts your trusted circle only if the grace period ends." />
+    <meta property="og:image" content="https://www.peartap.com/peartap-social.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A woman reading a book on her sofa in the evening" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image:alt" content="A woman reading a book on her sofa in the evening" />
+    <!--font-preload-->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://www.peartap.com/#website",
+            "url": "https://www.peartap.com/",
+            "name": "PearTap",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://www.peartap.com/#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.peartap.com/#organization",
+            "name": "PearTap",
+            "url": "https://www.peartap.com/",
+            "logo": "https://www.peartap.com/peartap-icon.webp"
+          },
+          {
+            "@type": "MobileApplication",
+            "@id": "https://www.peartap.com/#app",
+            "name": "PearTap",
+            "url": "https://www.peartap.com/",
+            "description": "A free daily check-in app for people who live alone, with one-tap check-ins, friendly reminders, and trusted-circle alerts.",
+            "operatingSystem": "iOS, Android",
+            "applicationCategory": "LifestyleApplication",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": 0 },
+            "publisher": { "@id": "https://www.peartap.com/#organization" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

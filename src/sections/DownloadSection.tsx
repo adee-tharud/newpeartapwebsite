@@ -8,8 +8,8 @@ export default function DownloadSection() {
   return (
     <section id="download" aria-labelledby="download-title" className="relative isolate overflow-hidden bg-vault text-inverse [&_:focus-visible]:outline-inverse">
       <picture className="pointer-events-none absolute inset-0 -z-20">
-        <source media="(max-width: 639px)" srcSet={eveningPhotoMobile} />
-        <img src={eveningPhoto} alt="" loading="lazy" decoding="async" className="size-full object-cover object-[65%_40%]" />
+        <source media="(max-width: 639px)" srcSet={eveningPhotoMobile} width="701" height="772" />
+        <img src={eveningPhoto} alt="" width="1600" height="820" loading="lazy" decoding="async" className="size-full object-cover object-[65%_40%]" />
       </picture>
       <span aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-t from-vault from-12% via-vault/90 via-48% to-secondary/25 md:bg-linear-to-r md:from-vault md:from-0% md:via-secondary/85 md:via-45% md:to-primary/25" />
       <PageContainer className="pt-44 pb-16 sm:pt-36 sm:pb-20 md:py-24 lg:py-28">
