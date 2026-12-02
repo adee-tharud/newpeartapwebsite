@@ -1,3 +1,4 @@
+import { supportEmail } from '../content/site'
 import BrandMark from './BrandMark'
 import PageContainer from './PageContainer'
 
@@ -13,6 +14,8 @@ export default function SiteFooter() {
           <p className="mt-1 text-sm text-muted">Live alone, never unnoticed.</p>
         </div>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-muted">
+          <a className="hover:text-primary" aria-label="Request the privacy policy by email" href={`mailto:${supportEmail}?subject=PearTap%20Privacy%20Policy`}>Privacy</a>
+          <a className="hover:text-primary" aria-label="Request the terms by email" href={`mailto:${supportEmail}?subject=PearTap%20Terms`}>Terms</a>
           <a className="hover:text-primary" href="#faq">Support</a>
           <span>© 2026 PearTap</span>
         </div>
