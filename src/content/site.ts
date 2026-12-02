@@ -1,5 +1,3 @@
-export const supportEmail = 'hello@peartap.app'
-
 export const navigation = [
   { label: 'How it works', href: '#how' },
   { label: 'Secure Vault', href: '#vault' },

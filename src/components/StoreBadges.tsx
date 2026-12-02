@@ -3,7 +3,7 @@ import appleDark from '../assets/peartap/apple-dark.svg'
 import appleLight from '../assets/peartap/apple-light.svg'
 import googleDark from '../assets/peartap/google-play-dark.svg'
 import googleLight from '../assets/peartap/google-play-light.svg'
-import { appStores, supportEmail } from '../content/site'
+import { appStores } from '../content/site'
 
 const stores = [
   { ...appStores.apple, darkIcon: appleDark, lightIcon: appleLight },
@@ -42,7 +42,7 @@ export default function StoreBadges({ download = false }: { download?: boolean }
       {download && (
         <p role="status" className="max-w-[21rem] text-sm text-inverse">
           {unavailableStore && (
-            <span className="mt-4 block">For {unavailableStore} availability, contact <a className="font-semibold underline" href={`mailto:${supportEmail}`}>{supportEmail}</a>.</span>
+            <span className="mt-4 block">{unavailableStore} downloads are currently unavailable.</span>
           )}
         </p>
       )}

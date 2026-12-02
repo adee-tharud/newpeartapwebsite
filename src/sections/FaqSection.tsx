@@ -3,7 +3,7 @@ import closedIcon from '../assets/peartap/faq-closed.svg'
 import openIcon from '../assets/peartap/faq-open.svg'
 import PageContainer from '../components/PageContainer'
 import SectionHeading from '../components/SectionHeading'
-import { faqs, supportEmail } from '../content/site'
+import { faqs } from '../content/site'
 
 export default function FaqSection() {
   const [activeFaq, setActiveFaq] = useState<string | null>(faqs[0].id)
@@ -13,7 +13,6 @@ export default function FaqSection() {
       <PageContainer className="grid gap-10 py-24 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:py-32">
         <div>
           <SectionHeading id="faq-title">Questions people ask first.</SectionHeading>
-          <p className="mt-4 text-lg text-muted">Something else? <a className="font-semibold text-primary hover:underline" href={`mailto:${supportEmail}`}>{supportEmail}</a></p>
         </div>
         <div className="border-t border-border">
           {faqs.map(({ id, question, answer }) => {
