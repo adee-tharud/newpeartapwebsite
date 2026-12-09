@@ -7,17 +7,6 @@ export const navigation = [
   { label: 'FAQ', href: '#faq' },
 ]
 
-type AppStore = {
-  name: string
-  label: string
-  downloadUrl?: string
-}
-
-export const appStores: Record<'apple' | 'google', AppStore> = {
-  apple: { name: 'App Store', label: 'Download on the' },
-  google: { name: 'Google Play', label: 'Get it on' },
-}
-
 export const timeline = [
   {
     id: 'check-in',
@@ -51,7 +40,7 @@ export const reminders = [
 ]
 
 export const caregiverSteps = [
-  'Install PearTap on your phone.',
+  'Once PearTap launches, install it on your phone.',
   'Create an account and choose the caregiver role.',
   'Paste the invite link you received into PearTap to connect.',
 ]
@@ -100,6 +89,6 @@ export const faqs = [
   {
     id: 'pricing',
     question: 'Is PearTap free?',
-    answer: 'Yes. PearTap is free to download and use.',
+    answer: 'Yes. PearTap will be free to download and use when it launches.',
   },
 ]
