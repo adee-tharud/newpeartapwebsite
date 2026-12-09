@@ -2,7 +2,7 @@ import eveningPhoto from '../assets/peartap/download-evening.webp'
 import eveningPhotoMobile from '../assets/peartap/download-evening-mobile.webp'
 import BrandMark from '../components/BrandMark'
 import PageContainer from '../components/PageContainer'
-import StoreBadges from '../components/StoreBadges'
+import { supportEmail } from '../content/site'
 
 export default function DownloadSection() {
   return (
@@ -15,9 +15,12 @@ export default function DownloadSection() {
       <PageContainer className="pt-44 pb-16 sm:pt-36 sm:pb-20 md:py-24 lg:py-28">
         <div className="w-fit rounded-[1.375rem] ring-2 ring-inverse/30"><BrandMark size="download" /></div>
         <h2 id="download-title" className="mt-6 max-w-[19ch] text-[2.25rem] leading-[1.06] font-extrabold tracking-[-0.035em] text-balance sm:text-[3rem] lg:text-[3.5rem]">
-          Tonight, tap once. Then get on with your evening.
+          PearTap hasn’t launched yet.
         </h2>
-        <div className="mt-7"><StoreBadges download /></div>
+        <p className="mt-6 max-w-[36ch] text-lg leading-relaxed">
+          When PearTap launches, you’ll find the iOS and Android download links here.
+        </p>
+        <a className="mt-5 inline-block font-semibold underline" href={`mailto:${supportEmail}`}>Contact the PearTap team</a>
       </PageContainer>
     </section>
   )
