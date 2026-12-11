@@ -1,5 +1,4 @@
-import SiteHeader from './components/SiteHeader'
-import SiteFooter from './components/SiteFooter'
+import SiteLayout from './components/SiteLayout'
 import SmoothScroll from './components/SmoothScroll'
 import HeroSection from './sections/HeroSection'
 import WhyPearTapSection from './sections/WhyPearTapSection'
@@ -14,11 +13,7 @@ export default function App() {
   return (
     <>
       <SmoothScroll />
-      <a href="#main" className="sr-only z-40 rounded-lg bg-inverse px-4 py-3 font-semibold text-primary focus:not-sr-only focus:fixed focus:top-3 focus:left-3">
-        Skip to content
-      </a>
-      <SiteHeader />
-      <main id="main" tabIndex={-1}>
+      <SiteLayout>
         <HeroSection />
         <WhyPearTapSection />
         <HowItWorksSection />
@@ -27,8 +22,7 @@ export default function App() {
         <CaregiverSection />
         <FaqSection />
         <DownloadSection />
-      </main>
-      <SiteFooter />
+      </SiteLayout>
     </>
   )
 }

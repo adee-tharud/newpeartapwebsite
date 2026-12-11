@@ -3,7 +3,7 @@ import BrandMark from './BrandMark'
 import PageContainer from './PageContainer'
 import { navigation } from '../content/site'
 
-export default function SiteHeader() {
+export default function SiteHeader({ homePath }: { homePath: string }) {
   const [menuOpen, setMenuOpen] = useState(false)
   const menuButton = useRef<HTMLButtonElement>(null)
 
@@ -18,17 +18,17 @@ export default function SiteHeader() {
       }}
     >
       <PageContainer className="flex h-16 items-center justify-between gap-3 max-[360px]:gap-2 md:gap-6">
-        <a href="#top" aria-label="PearTap home" className="flex shrink-0 items-center gap-2.5 text-[1.375rem] font-extrabold tracking-[-0.02em] text-primary max-[360px]:text-lg" onClick={() => setMenuOpen(false)}>
+        <a href={homePath || '#top'} aria-label="PearTap home" className="flex shrink-0 items-center gap-2.5 text-[1.375rem] font-extrabold tracking-[-0.02em] text-primary max-[360px]:text-lg" onClick={() => setMenuOpen(false)}>
           <BrandMark />
           PearTap
         </a>
         <nav aria-label="Main navigation" className="hidden items-center gap-7 md:flex lg:gap-8">
           {navigation.map(({ label, href }) => (
-            <a key={href} href={href} className="text-[0.9375rem] font-medium text-muted hover:text-primary">{label}</a>
+            <a key={href} href={homePath + href} className="text-[0.9375rem] font-medium text-muted hover:text-primary">{label}</a>
           ))}
         </nav>
         <div className="flex shrink-0 items-center gap-1 sm:gap-3">
-          <a href="#download" onClick={() => setMenuOpen(false)} className="rounded-full bg-primary px-3.5 py-2.5 text-sm font-semibold text-inverse transition-colors hover:bg-secondary max-[360px]:px-2.5 sm:px-5">
+          <a href={homePath + '#download'} onClick={() => setMenuOpen(false)} className="rounded-full bg-primary px-3.5 py-2.5 text-sm font-semibold text-inverse transition-colors hover:bg-secondary max-[360px]:px-2.5 sm:px-5">
             Launch status
           </a>
           <button
@@ -49,7 +49,7 @@ export default function SiteHeader() {
       <nav id="mobile-navigation" aria-label="Mobile navigation" hidden={!menuOpen} className="absolute inset-x-0 top-full border-b border-border bg-canvas py-2 shadow-md shadow-secondary/10 md:hidden">
         <PageContainer>
           {navigation.map(({ label, href }) => (
-            <a key={href} href={href} onClick={() => setMenuOpen(false)} className="block rounded-lg px-3 py-3 font-medium text-ink hover:bg-surface-blue hover:text-primary">{label}</a>
+            <a key={href} href={homePath + href} onClick={() => setMenuOpen(false)} className="block rounded-lg px-3 py-3 font-medium text-ink hover:bg-surface-blue hover:text-primary">{label}</a>
           ))}
         </PageContainer>
       </nav>
