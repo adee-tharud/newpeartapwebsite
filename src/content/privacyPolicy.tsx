@@ -3,8 +3,8 @@ import { supportEmail } from './site'
 const privacyEmail = <a href={`mailto:${supportEmail}`}>{supportEmail}</a>
 
 export const privacyPolicy = {
-  effectiveDate: '2026-12-11',
-  effectiveDateLabel: 'December 11, 2026',
+  effectiveDate: '2026-12-13',
+  effectiveDateLabel: 'December 13, 2026',
   introduction: (
     <>
       PearTap helps you check in and asks people you choose to check on you if you stay overdue after
@@ -56,6 +56,14 @@ export const privacyPolicy = {
             We use service providers to host PearTap, manage sign-ins, send notifications and emails,
             and diagnose crashes when crash reporting is enabled. We require these providers to protect
             the information they handle for us. We may also disclose information when required by law.
+          </p>
+          <p>
+            When bot protection is enabled, we use Cloudflare Turnstile to protect sign-in and
+            account creation against automated abuse. Cloudflare processes technical signals such
+            as your IP address and browser information to perform this check.{' '}
+            <a href="https://developers.cloudflare.com/turnstile/reference/turnstile-privacy-addendum/">
+              Cloudflare Turnstile Privacy Addendum
+            </a>
           </p>
           <p>
             PearTap encrypts Secret Messages on your phone before uploading them. An active message can
