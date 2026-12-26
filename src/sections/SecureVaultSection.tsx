@@ -8,9 +8,9 @@ import PageContainer from '../components/PageContainer'
 import SectionHeading from '../components/SectionHeading'
 
 const vaultNotes = [
-  { title: 'Spare key and alarm code', recipients: 'Nimali, Ravi', icon: key },
-  { title: 'Medications and my GP', recipients: 'Nimali', icon: medication },
-  { title: 'Insurance and documents', recipients: 'Ravi', icon: documents },
+  { title: 'Spare key and alarm code', recipients: 'Emily, James', icon: key },
+  { title: 'Medications and my GP', recipients: 'Emily', icon: medication },
+  { title: 'Insurance and documents', recipients: 'James', icon: documents },
 ]
 
 function VaultPreview() {

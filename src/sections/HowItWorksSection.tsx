@@ -24,8 +24,8 @@ function ReminderPreview() {
 function AlertPreview() {
   return (
     <div className="mt-5 max-w-md space-y-1.5 rounded-2xl border border-alert/25 bg-alert-soft px-4 py-4 text-sm">
-      <p className="font-semibold text-alert-text">PearTap alert · to Nimali</p>
-      <p className="font-medium">Adeesha hasn’t checked in today. Last check-in was yesterday at 7:42 PM.</p>
+      <p className="font-semibold text-alert-text">PearTap alert · to Emily</p>
+      <p className="font-medium">Arthur hasn’t checked in today. Last check-in was yesterday at 7:42 PM.</p>
       <p className="text-muted">Could you give them a call or stop by?</p>
     </div>
   )

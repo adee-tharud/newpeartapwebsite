@@ -29,7 +29,7 @@ export default function SiteHeader({ homePath }: { homePath: string }) {
         </nav>
         <div className="flex shrink-0 items-center gap-1 sm:gap-3">
           <a href={homePath + '#download'} onClick={() => setMenuOpen(false)} className="rounded-full bg-primary px-3.5 py-2.5 text-sm font-semibold text-inverse transition-colors hover:bg-secondary max-[360px]:px-2.5 sm:px-5">
-            Launch status
+            Join beta
           </a>
           <button
             ref={menuButton}

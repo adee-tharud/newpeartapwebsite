@@ -9,7 +9,7 @@ export const privacyPolicy = {
     <>
       PearTap helps you check in and asks people you choose to check on you if you stay overdue after
       reminders. This policy covers members, caregivers, invitees, and Secret Message recipients.
-      PearTap is operated by Adeesha Tharud in Kurnegala, Sri Lanka. You can reach us at {privacyEmail}.
+      PearTap is operated by Arthur Tharud in Kurnegala, Sri Lanka. You can reach us at {privacyEmail}.
     </>
   ),
   sections: [

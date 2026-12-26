@@ -1,3 +1,4 @@
+import googlePlay from '../assets/peartap/google-play-light.svg'
 import shield from '../assets/peartap/privacy-shield.svg'
 import PageContainer from '../components/PageContainer'
 import CheckInDemo from './CheckInDemo'
@@ -13,7 +14,10 @@ export default function HeroSection() {
           <p className="mt-6 max-w-[33rem] text-lg leading-relaxed text-muted sm:text-xl">
             PearTap is a free daily check-in app for people who live alone. Tap once to say you’re okay. If you miss a check-in, PearTap sends reminders before alerting your trusted circle.
           </p>
-          <p className="mt-9 text-lg font-semibold text-secondary">Coming to iOS and Android. PearTap hasn’t launched yet.</p>
+          <a href="#download" className="mt-9 inline-flex items-center gap-2.5 rounded-full bg-primary px-6 py-3 font-semibold text-inverse transition-colors hover:bg-secondary">
+            <img src={googlePlay} width="20" height="20" alt="" />
+            Join the Android beta
+          </a>
           <p className="mt-6 flex items-center gap-2 text-sm text-muted">
             <img src={shield} width="16" height="16" alt="" className="shrink-0" />
             No tracking, no location sharing. Just one tap.
