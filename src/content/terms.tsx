@@ -6,7 +6,7 @@ export const terms = {
   introduction: (
     <>
       These Terms apply when you agree to them and use PearTap. Your agreement is with
-      Adeesha Tharud. Our <a href="/privacy/">Privacy Policy</a> explains how we handle your information.
+      Arthur Tharud. Our <a href="/privacy/">Privacy Policy</a> explains how we handle your information.
     </>
   ),
   sections: [

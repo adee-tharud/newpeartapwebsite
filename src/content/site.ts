@@ -1,5 +1,28 @@
 export const supportEmail = 'support@peartap.com'
 
+export const betaSteps = [
+  {
+    title: 'Join our testers group',
+    instruction: 'Open the group and select',
+    action: 'Join group',
+    label: 'Join the testers group',
+    href: 'https://groups.google.com/g/peartaptesters',
+  },
+  {
+    title: 'Become a tester',
+    instruction: 'Open this page and select',
+    action: 'Become a tester',
+    label: 'Become a tester',
+    href: 'https://play.google.com/apps/testing/com.peartap.app',
+  },
+  {
+    title: 'Install PearTap',
+    instruction: 'Download the app from Google Play.',
+    label: 'Install on Android',
+    href: 'https://play.google.com/store/apps/details?id=com.peartap.app',
+  },
+]
+
 export const navigation = [
   { label: 'How it works', href: '#how' },
   { label: 'Secure Vault', href: '#vault' },
@@ -35,12 +58,12 @@ export const timeline = [
 ] as const
 
 export const reminders = [
-  { time: '8:30 PM', message: 'Hey Adeesha, just a nudge. Tap when you get a sec.' },
+  { time: '8:30 PM', message: 'Hey Arthur, just a nudge. Tap when you get a sec.' },
   { time: '9:15 PM', message: 'Still there? One tap and we’re all good.' },
 ]
 
 export const caregiverSteps = [
-  'Once PearTap launches, install it on your phone.',
+  'Install PearTap on your phone.',
   'Create an account and choose the caregiver role.',
   'Paste the invite link you received into PearTap to connect.',
 ]
@@ -89,6 +112,6 @@ export const faqs = [
   {
     id: 'pricing',
     question: 'Is PearTap free?',
-    answer: 'Yes. PearTap will be free to download and use when it launches.',
+    answer: 'Yes. The Android beta is free, and PearTap will be free to download and use when it launches.',
   },
 ]
