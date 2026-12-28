@@ -15,6 +15,9 @@
   --color-device-screen: #e1f0fb;
   --color-highlight: #c9e4f8;
   --color-border: #dde6f2;
+  --color-footer: #f5f8fd;
+  --color-footer-text: #475569;
+  --color-footer-divider: #e2e8f0;
 
   /* Secure Vault backgrounds and light accents. */
   --color-vault: #0a1f47;

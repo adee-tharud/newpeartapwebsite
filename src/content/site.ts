@@ -1,4 +1,13 @@
+import { FaInstagram, FaLinkedin, FaTiktok, FaXTwitter } from 'react-icons/fa6'
+
 export const supportEmail = 'support@peartap.com'
+
+export const socialLinks = [
+  { label: 'X', href: 'https://x.com/peartapapp', Icon: FaXTwitter },
+  { label: 'Instagram', href: 'https://www.instagram.com/peartap.app/', Icon: FaInstagram },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@peartap.app', Icon: FaTiktok },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/peartap/posts/', Icon: FaLinkedin },
+]
 
 export const betaSteps = [
   {
